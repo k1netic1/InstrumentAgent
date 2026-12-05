@@ -1,0 +1,2598 @@
+{
+ "source": "soundshed/soundshed-app src/spork/src/devices/spark/sparkFxCatalog.ts (main)",
+ "slotOrder": [
+  "gate",
+  "comp",
+  "drive",
+  "amp",
+  "modulation",
+  "delay",
+  "reverb"
+ ],
+ "catalog": [
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.RolandJC120",
+   "name": "Silver 120",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.3
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.8
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.Twin",
+   "name": "Blackface Duo",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.5
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.8
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.ADClean",
+   "name": "AD Clean",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.5
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.3
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.94MatchDCV2",
+   "name": "Match DC",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.4
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.Bassman",
+   "name": "Tweed Bass",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.7
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.5
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.4
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.AC Boost",
+   "name": "AC Boost",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": null
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": null
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": null
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": null
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": null
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.Checkmate",
+   "name": "Checkmate",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.4
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.TwoStoneSP50",
+   "name": "Two Stone SP50",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.6
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.Deluxe65",
+   "name": "American Deluxe",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.2
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.Plexi",
+   "name": "Plexiglas",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.5
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.3
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.OverDrivenJM45",
+   "name": "JM45",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.3
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.OverDrivenLuxVerb",
+   "name": "Lux Verb",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.3
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.2
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.3
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.4
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.8
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.Bogner",
+   "name": "RB 101",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.6
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.4
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.OrangeAD30",
+   "name": "British 30",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.3
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.AmericanHighGain",
+   "name": "American High Gain",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.6
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.8
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.SLO100",
+   "name": "Slo 100",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.5
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.YJM100",
+   "name": "YJM100",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.6
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.Rectifier",
+   "name": "Treadplate",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.6
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.8
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.EVH",
+   "name": "Insane",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.7
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.6
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.3
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.9
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.SwitchAxeLead",
+   "name": "SwitchAxe",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.5
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.Invader",
+   "name": "Rocker V",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.6
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.BE101",
+   "name": "BE 101",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.6
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.4
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.8
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.Acoustic",
+   "name": "Pure Acoustic",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.5
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.AcousticAmpV2",
+   "name": "Fishboy",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.4
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.1
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.7
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.8
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.FatAcousticV2",
+   "name": "Jumbo",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.5
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.7
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.FlatAcoustic",
+   "name": "Flat Acoustic",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.6
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.7
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.GK800",
+   "name": "RB-800",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.9
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.Sunny3000",
+   "name": "Sunny 3000",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.W600",
+   "name": "W600",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.3
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.9
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.Hammer500",
+   "name": "Hammer 500",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.3
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.7
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.8
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.6505Plus",
+   "name": "Insane 6508",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.ODS50CN",
+   "name": "ODS 50",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.BluesJrTweed",
+   "name": "Blues Boy",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.JH.JTM45",
+   "name": "Marshall JTM45/100",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.JH.SuperLead100",
+   "name": "Marshall Super Lead 100",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 1
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.JH.DualShowman",
+   "name": "Fender Dual Showman",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.JH.Sunn100",
+   "name": "Sunn 100S",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.JH.Bassman50Silver",
+   "name": "Fender Bassman 50 Silverface",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "amp",
+   "dspId": "pg.spark40.JH.SoundCity100",
+   "name": "Sound City 100",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Middle",
+     "default": 0.4
+    },
+    {
+     "index": 3,
+     "name": "Bass",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Master",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "comp",
+   "dspId": "pg.spark40.LA2AComp",
+   "name": "LA Comp",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Limit/Compress",
+     "default": 0
+    },
+    {
+     "index": 1,
+     "name": "Gain",
+     "default": 0.7
+    },
+    {
+     "index": 2,
+     "name": "Peak Reduction",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "comp",
+   "dspId": "pg.spark40.BlueComp",
+   "name": "Sustainer",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Tone",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Attack",
+     "default": 0.5
+    },
+    {
+     "index": 3,
+     "name": "Sustain",
+     "default": 0.6
+    }
+   ]
+  },
+  {
+   "type": "comp",
+   "dspId": "pg.spark40.Compressor",
+   "name": "Red Comp",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Output",
+     "default": 0.4
+    },
+    {
+     "index": 1,
+     "name": "Sensitivity",
+     "default": 0.6
+    }
+   ]
+  },
+  {
+   "type": "comp",
+   "dspId": "pg.spark40.BassComp",
+   "name": "Bass Comp",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Comp",
+     "default": 0.4
+    },
+    {
+     "index": 1,
+     "name": "Gain",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "comp",
+   "dspId": "pg.spark40.BBEOpticalComp",
+   "name": "Optical Comp",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Volume",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Comp",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Pad",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "type": "comp",
+   "dspId": "pg.spark40.JH.Vox846",
+   "name": "Vox 846 Wah",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Wah Shape",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "BPM",
+     "default": 0
+    },
+    {
+     "index": 2,
+     "name": "Milliseconds",
+     "default": 0.2
+    },
+    {
+     "index": 3,
+     "name": "Bars",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "Sensitivity",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "delay",
+   "dspId": "pg.spark40.DelayMono",
+   "name": "Digital Delay",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "E.Level",
+     "default": 0.4
+    },
+    {
+     "index": 1,
+     "name": "F.Back",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "D.Time",
+     "default": 0.7
+    },
+    {
+     "index": 3,
+     "name": "Mode",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "BPM",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "type": "delay",
+   "dspId": "pg.spark40.DelayEchoFilt",
+   "name": "Delay/Echo",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Delay",
+     "default": 0.2
+    },
+    {
+     "index": 1,
+     "name": "Feedback",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Level",
+     "default": 0.7
+    },
+    {
+     "index": 3,
+     "name": "Tone",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "BPM",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "type": "delay",
+   "dspId": "pg.spark40.VintageDelay",
+   "name": "Vintage Delay",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Repeat Rate",
+     "default": 0.3
+    },
+    {
+     "index": 1,
+     "name": "Intensity",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Echo",
+     "default": 0.7
+    },
+    {
+     "index": 3,
+     "name": "BPM",
+     "default": 1
+    }
+   ]
+  },
+  {
+   "type": "delay",
+   "dspId": "pg.spark40.DelayReverse",
+   "name": "Reverse Delay",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Mix",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Decay",
+     "default": 0.4
+    },
+    {
+     "index": 2,
+     "name": "Filter",
+     "default": 0.7
+    },
+    {
+     "index": 3,
+     "name": "Time",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "BPM",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "type": "delay",
+   "dspId": "pg.spark40.DelayMultiHead",
+   "name": "Multi Head",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Repeat Rate",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Intensity",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Echo Vol",
+     "default": 0.5
+    },
+    {
+     "index": 3,
+     "name": "Mode Selector",
+     "default": 0.6
+    },
+    {
+     "index": 4,
+     "name": "BPM",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "type": "delay",
+   "dspId": "pg.spark40.DelayRe201",
+   "name": "Echo Tape",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Sustain",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Volume",
+     "default": 0.6
+    },
+    {
+     "index": 2,
+     "name": "Tone",
+     "default": 0.8
+    },
+    {
+     "index": 3,
+     "name": "Short -> Long",
+     "default": 0.4
+    },
+    {
+     "index": 4,
+     "name": "BPM",
+     "default": 1
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.Booster",
+   "name": "Booster",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Gain",
+     "default": 0.8
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.DistortionTS9",
+   "name": "Tube Drive",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Overdrive",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Tone",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Level",
+     "default": 0.6
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.Overdrive",
+   "name": "Over Drive",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Tone",
+     "default": 0.7
+    },
+    {
+     "index": 2,
+     "name": "Drive",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.Fuzz",
+   "name": "Fuzz Face",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Volume",
+     "default": 0.4
+    },
+    {
+     "index": 1,
+     "name": "Fuzz",
+     "default": 0.8
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.ProCoRat",
+   "name": "Black Op",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Distortion",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Filter",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Volume",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.BassBigMuff",
+   "name": "Bass Muff",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Volume",
+     "default": 0.3
+    },
+    {
+     "index": 1,
+     "name": "Tone",
+     "default": 0.8
+    },
+    {
+     "index": 2,
+     "name": "Sustain",
+     "default": 0.9
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.GuitarMuff",
+   "name": "Guitar Muff",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Volume",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Tone",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Sustain",
+     "default": 0.8
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.MaestroBassmaster",
+   "name": "Bassmaster",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Brass Vol",
+     "default": 0.4
+    },
+    {
+     "index": 1,
+     "name": "Sensitivity",
+     "default": 0.8
+    },
+    {
+     "index": 2,
+     "name": "Bass Vol",
+     "default": 0.2
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.SABdriver",
+   "name": "SAB Driver",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Volume",
+     "default": 0.4
+    },
+    {
+     "index": 1,
+     "name": "Tone",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Drive",
+     "default": 0.8
+    },
+    {
+     "index": 3,
+     "name": "HP/LP",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.TrebleBooster",
+   "name": "Treble Booster",
+   "experimental": true,
+   "params": [
+    {
+     "index": 0,
+     "name": "P3",
+     "default": 0.3
+    },
+    {
+     "index": 1,
+     "name": "P2",
+     "default": 0.8
+    },
+    {
+     "index": 2,
+     "name": "P1",
+     "default": 0.9
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.KlonCentaurSilver",
+   "name": "Clone Drive",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Output",
+     "default": 1
+    },
+    {
+     "index": 1,
+     "name": "Treble",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Gain",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.JH.AxisFuzz",
+   "name": "Roger Mayer Axis Fuzz",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Volume",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Drive",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.JH.SupaFuzz",
+   "name": "Supa Fuzz",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Volume",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Filter",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.JH.Octavia",
+   "name": "Octavia",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Fuzz",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "drive",
+   "dspId": "pg.spark40.JH.FuzzTone",
+   "name": "Maestro Fuzz-Tone",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Volume",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Attack",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "gate",
+   "dspId": "pg.spark40.bias.noisegate",
+   "name": "Gate",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Threshold",
+     "default": 0.2
+    },
+    {
+     "index": 1,
+     "name": "Decay",
+     "default": 0.1
+    }
+   ]
+  },
+  {
+   "type": "modulation",
+   "dspId": "pg.spark40.Tremolo",
+   "name": "Tremolo",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Speed",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Depth",
+     "default": 0.7
+    },
+    {
+     "index": 2,
+     "name": "Level",
+     "default": 0.6
+    }
+   ]
+  },
+  {
+   "type": "modulation",
+   "dspId": "pg.spark40.ChorusAnalog",
+   "name": "Digital Chorus",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "E.Level",
+     "default": 0.8
+    },
+    {
+     "index": 1,
+     "name": "Rate",
+     "default": 0.3
+    },
+    {
+     "index": 2,
+     "name": "Depth",
+     "default": 0.7
+    },
+    {
+     "index": 3,
+     "name": "Tone",
+     "default": 0.6
+    }
+   ]
+  },
+  {
+   "type": "modulation",
+   "dspId": "pg.spark40.Flanger",
+   "name": "Flanger",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Rate",
+     "default": 0.4
+    },
+    {
+     "index": 1,
+     "name": "Mix",
+     "default": 0.7
+    },
+    {
+     "index": 2,
+     "name": "Depth",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "modulation",
+   "dspId": "pg.spark40.Phaser",
+   "name": "Phaser",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Speed",
+     "default": 0.6
+    },
+    {
+     "index": 1,
+     "name": "Intensity",
+     "default": 0.6
+    }
+   ]
+  },
+  {
+   "type": "modulation",
+   "dspId": "pg.spark40.Vibrato01",
+   "name": "Vibrato",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Speed",
+     "default": 0.8
+    },
+    {
+     "index": 1,
+     "name": "Depth",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "modulation",
+   "dspId": "pg.spark40.UniVibe",
+   "name": "Vibe",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Speed",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Chorus / Vibrato",
+     "default": 1
+    },
+    {
+     "index": 2,
+     "name": "Intensity",
+     "default": 0.7
+    }
+   ]
+  },
+  {
+   "type": "modulation",
+   "dspId": "pg.spark40.Cloner",
+   "name": "Cloner Chorus",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Rate",
+     "default": 0.2
+    },
+    {
+     "index": 1,
+     "name": "Depth (High / Low)",
+     "default": 1
+    }
+   ]
+  },
+  {
+   "type": "modulation",
+   "dspId": "pg.spark40.MiniVibe",
+   "name": "Mini Vibe",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Speed",
+     "default": 0.3
+    },
+    {
+     "index": 1,
+     "name": "Intensity",
+     "default": 0.3
+    }
+   ]
+  },
+  {
+   "type": "modulation",
+   "dspId": "pg.spark40.Tremolator",
+   "name": "Tremolator",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Depth",
+     "default": 0.7
+    },
+    {
+     "index": 1,
+     "name": "Speed",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "BPM",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "type": "modulation",
+   "dspId": "pg.spark40.TremoloSquare",
+   "name": "Tremolo Square",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Speed",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "Depth",
+     "default": 0.7
+    },
+    {
+     "index": 2,
+     "name": "Level",
+     "default": 0.6
+    }
+   ]
+  },
+  {
+   "type": "modulation",
+   "dspId": "pg.spark40.GuitarEQ6",
+   "name": "Guitar EQ",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": 0.5
+    },
+    {
+     "index": 1,
+     "name": "100",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "200",
+     "default": 0.5
+    },
+    {
+     "index": 3,
+     "name": "400",
+     "default": 0.5
+    },
+    {
+     "index": 4,
+     "name": "800",
+     "default": 0.5
+    },
+    {
+     "index": 5,
+     "name": "1.6K",
+     "default": 0.5
+    },
+    {
+     "index": 6,
+     "name": "3.2K",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "modulation",
+   "dspId": "pg.spark40.JH.VoodooVibeJr",
+   "name": "Voodoo Vibe Junior",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Speed",
+     "default": 0.2
+    },
+    {
+     "index": 1,
+     "name": "Sweep",
+     "default": 0.5
+    },
+    {
+     "index": 2,
+     "name": "Intensity",
+     "default": 0.7
+    },
+    {
+     "index": 3,
+     "name": "Chorus/Vibrato",
+     "default": 0.5
+    }
+   ]
+  },
+  {
+   "type": "reverb",
+   "dspId": "pg.spark40.bias.reverb.0",
+   "name": "Room Studio A",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": null
+    },
+    {
+     "index": 1,
+     "name": "Damping",
+     "default": null
+    },
+    {
+     "index": 2,
+     "name": "Low Cut",
+     "default": null
+    },
+    {
+     "index": 3,
+     "name": "High Cut",
+     "default": null
+    },
+    {
+     "index": 4,
+     "name": "Dwell",
+     "default": null
+    },
+    {
+     "index": 5,
+     "name": "Time",
+     "default": null
+    }
+   ]
+  },
+  {
+   "type": "reverb",
+   "dspId": "pg.spark40.bias.reverb.1",
+   "name": "Room Studio B",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": null
+    },
+    {
+     "index": 1,
+     "name": "Damping",
+     "default": null
+    },
+    {
+     "index": 2,
+     "name": "Low Cut",
+     "default": null
+    },
+    {
+     "index": 3,
+     "name": "High Cut",
+     "default": null
+    },
+    {
+     "index": 4,
+     "name": "Dwell",
+     "default": null
+    },
+    {
+     "index": 5,
+     "name": "Time",
+     "default": null
+    }
+   ]
+  },
+  {
+   "type": "reverb",
+   "dspId": "pg.spark40.bias.reverb.2",
+   "name": "Chamber",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": null
+    },
+    {
+     "index": 1,
+     "name": "Damping",
+     "default": null
+    },
+    {
+     "index": 2,
+     "name": "Low Cut",
+     "default": null
+    },
+    {
+     "index": 3,
+     "name": "High Cut",
+     "default": null
+    },
+    {
+     "index": 4,
+     "name": "Dwell",
+     "default": null
+    },
+    {
+     "index": 5,
+     "name": "Time",
+     "default": null
+    }
+   ]
+  },
+  {
+   "type": "reverb",
+   "dspId": "pg.spark40.bias.reverb.3",
+   "name": "Hall Natural",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": null
+    },
+    {
+     "index": 1,
+     "name": "Damping",
+     "default": null
+    },
+    {
+     "index": 2,
+     "name": "Low Cut",
+     "default": null
+    },
+    {
+     "index": 3,
+     "name": "High Cut",
+     "default": null
+    },
+    {
+     "index": 4,
+     "name": "Dwell",
+     "default": null
+    },
+    {
+     "index": 5,
+     "name": "Time",
+     "default": null
+    }
+   ]
+  },
+  {
+   "type": "reverb",
+   "dspId": "pg.spark40.bias.reverb.4",
+   "name": "Hall Medium",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": null
+    },
+    {
+     "index": 1,
+     "name": "Damping",
+     "default": null
+    },
+    {
+     "index": 2,
+     "name": "Low Cut",
+     "default": null
+    },
+    {
+     "index": 3,
+     "name": "High Cut",
+     "default": null
+    },
+    {
+     "index": 4,
+     "name": "Dwell",
+     "default": null
+    },
+    {
+     "index": 5,
+     "name": "Time",
+     "default": null
+    }
+   ]
+  },
+  {
+   "type": "reverb",
+   "dspId": "pg.spark40.bias.reverb.5",
+   "name": "Hall Ambient",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": null
+    },
+    {
+     "index": 1,
+     "name": "Damping",
+     "default": null
+    },
+    {
+     "index": 2,
+     "name": "Low Cut",
+     "default": null
+    },
+    {
+     "index": 3,
+     "name": "High Cut",
+     "default": null
+    },
+    {
+     "index": 4,
+     "name": "Dwell",
+     "default": null
+    },
+    {
+     "index": 5,
+     "name": "Time",
+     "default": null
+    }
+   ]
+  },
+  {
+   "type": "reverb",
+   "dspId": "pg.spark40.bias.reverb.6",
+   "name": "Plate Short",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": null
+    },
+    {
+     "index": 1,
+     "name": "Damping",
+     "default": null
+    },
+    {
+     "index": 2,
+     "name": "Low Cut",
+     "default": null
+    },
+    {
+     "index": 3,
+     "name": "High Cut",
+     "default": null
+    },
+    {
+     "index": 4,
+     "name": "Dwell",
+     "default": null
+    },
+    {
+     "index": 5,
+     "name": "Time",
+     "default": null
+    }
+   ]
+  },
+  {
+   "type": "reverb",
+   "dspId": "pg.spark40.bias.reverb.7",
+   "name": "Plate Rich",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": null
+    },
+    {
+     "index": 1,
+     "name": "Damping",
+     "default": null
+    },
+    {
+     "index": 2,
+     "name": "Low Cut",
+     "default": null
+    },
+    {
+     "index": 3,
+     "name": "High Cut",
+     "default": null
+    },
+    {
+     "index": 4,
+     "name": "Dwell",
+     "default": null
+    },
+    {
+     "index": 5,
+     "name": "Time",
+     "default": null
+    }
+   ]
+  },
+  {
+   "type": "reverb",
+   "dspId": "pg.spark40.bias.reverb.8",
+   "name": "Plate Long",
+   "experimental": false,
+   "params": [
+    {
+     "index": 0,
+     "name": "Level",
+     "default": null
+    },
+    {
+     "index": 1,
+     "name": "Damping",
+     "default": null
+    },
+    {
+     "index": 2,
+     "name": "Low Cut",
+     "default": null
+    },
+    {
+     "index": 3,
+     "name": "High Cut",
+     "default": null
+    },
+    {
+     "index": 4,
+     "name": "Dwell",
+     "default": null
+    },
+    {
+     "index": 5,
+     "name": "Time",
+     "default": null
+    }
+   ]
+  }
+ ]
+}
